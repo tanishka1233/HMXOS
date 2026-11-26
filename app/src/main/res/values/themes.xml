@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Minimal platform theme; all visual styling is done in Compose. -->
+    <style name="HmxHomeTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/obsidian</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
